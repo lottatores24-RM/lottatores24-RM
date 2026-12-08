@@ -35,7 +35,7 @@ Mahasiswa IT yang suka bikin website, tools kecil yang berguna, dan konten video
 
 | Project | Deskripsi | Stack | Demo |
 |---|---|---|---|
-| [wp-nusalangkah](https://github.com/lottatores24-RM/wp-nusalangkah) | Tema WordPress custom untuk tour & travel: katalog paket wisata, filter destinasi & harga, form penawaran aman, SEO JSON-LD | WordPress · PHP · MySQL · JavaScript | [Screenshot](https://github.com/lottatores24-RM/wp-nusalangkah/blob/main/docs/cover.png) |
+| [wp-nusalangkah](https://github.com/lottatores24-RM/wp-nusalangkah) | Tema WordPress custom untuk tour & travel: katalog paket wisata, filter destinasi & harga, form penawaran aman, SEO JSON-LD | WordPress · PHP · MySQL · JavaScript | [Live demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/blueprint.json) |
 | [it-pms](https://github.com/lottatores24-RM/it-pms) | Aplikasi manajemen proyek TI: task, Kanban, risiko, issue, change request, dashboard KPI & EVM | Laravel · PHP · MySQL · Tailwind · Chart.js | – |
 | [webteakdekoindonesia](https://github.com/lottatores24-RM/webteakdekoindonesia) | Website katalog B2B bilingual (EN/ID) untuk produsen furnitur jati | Next.js · TypeScript · Tailwind · next-intl | [Lihat](https://webteakdekoindonesia.vercel.app) |
 | [SDNAMBARUKMO](https://github.com/lottatores24-RM/SDNAMBARUKMO) | Website sekolah dasar, 15+ halaman, tanpa framework | HTML · CSS · JavaScript | [Lihat](https://sdnmbarukmo.vercel.app) |
